@@ -1,0 +1,10 @@
+/vendor/
+/node_modules/
+.env
+firebase-key.json
+composer.phar
+db
+config/secrets.php
+.env
+firebase-key.json
+/vendor/
